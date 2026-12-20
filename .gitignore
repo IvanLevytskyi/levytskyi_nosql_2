@@ -1,0 +1,6 @@
+.env
+arxiv-metadata-oai-snapshot.json
+arxiv.zip
+data/
+embeddings/
+.venv
